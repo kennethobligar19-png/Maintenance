@@ -1,0 +1,63 @@
+# depslib dependency file v1.0
+1776762370 source:d:\projects\newmed\maintenance\medicine.c
+	<stdio.h>
+	<string.h>
+	"medicine.h"
+
+1776762279 d:\projects\newmed\maintenance\medicine.h
+
+1776988695 source:d:\projects\newmed\maintenance\asteriskpass.c
+	<stdio.h>
+	<conio.h>
+	<stdlib.h>
+	"asteriskpass.h"
+
+1776988653 d:\projects\newmed\maintenance\asteriskpass.h
+
+1776831624 source:d:\projects\newmed\maintenance\loginandsignup.c
+	<stdio.h>
+	<string.h>
+	"loginandsignup.h"
+	"asteriskpass.h"
+	"medicine.h"
+
+1776831727 d:\projects\newmed\maintenance\loginandsignup.h
+
+1777003160 source:d:\projects\newmed\maintenance\main.c
+	<stdio.h>
+	"LoginSignUp/loginandsignup.h"
+	"Utilities/clear.h"
+
+1777077356 source:d:\projects\newmed\maintenance\utilities\asteriskpass.c
+	<stdio.h>
+	<conio.h>
+	"asteriskpass.h"
+
+1776990275 d:\projects\newmed\maintenance\utilities\asteriskpass.h
+
+1776995145 d:\projects\newmed\maintenance\loginsignup\loginandsignup.h
+
+1776989894 d:\projects\newmed\maintenance\utilities\clear.h
+
+1777077424 source:d:\projects\newmed\maintenance\utilities\clear.c
+	"clear.h"
+	<stdlib.h>
+
+1777083413 source:d:\projects\newmed\maintenance\mainsystem\medicine.c
+	<stdio.h>
+	<string.h>
+	<conio.h>
+	"medicine.h"
+	"../Utilities/clear.h"
+
+1777082864 d:\projects\newmed\maintenance\mainsystem\medicine.h
+	<time.h>
+
+1777079079 source:d:\projects\newmed\maintenance\loginsignup\loginandsignup.c
+	<stdio.h>
+	<string.h>
+	"loginandsignup.h"
+	"../Utilities/asteriskpass.h"
+	"../MainSystem/medicine.h"
+	"../Utilities/clear.h"
+
